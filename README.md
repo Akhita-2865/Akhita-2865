@@ -1,3 +1,1 @@
-## Hi  👋
-
-<
+## Hi👋,I am Akhita Das
