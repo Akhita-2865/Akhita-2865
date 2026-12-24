@@ -5,7 +5,11 @@
 
 ### Software Developer in the making
 
-I'm a Computer Science student who enjoys learning and building things.
+I'm a BCA student who enjoys learning and building things.
+I'm interested in data structures, algorithms and problem solving in C++.
+I'm also exploring Python and the basics of AI and soft computing.
+I believe in learning step by step and improving with every project.
+Alongside coding, I work on my communication and soft skills.
 
 📍 Kolkata, West Bengal, India
 
@@ -18,9 +22,9 @@ I'm a Computer Science student who enjoys learning and building things.
 ---
 
 ## 🧑‍🎓 About Me
-- 🎓 Studying Computer Science at IEM Kolkata
-- 🌱 Currently learning programming and problem solving
-- 🛠 Building my coding skills step by step
+- 🎓 Pursuing **BCA (Hons)** at IEM Kolkata — Class of 2028
+- 🛠 Focused on **Applied DSA in C++**, professional Git workflows, and error-isolated backend architecture
+- 📜 NPTEL certified (IIT Kanpur, Elite + Silver) — Developing Soft Skills and Personality
 
 ---
 
