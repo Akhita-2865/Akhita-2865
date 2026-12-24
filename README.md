@@ -1,8 +1,6 @@
-
 <div align="center">
-# Hi, I am Akhita Das 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&color=2F81F7&center=true&vCenter=true&width=420&lines=Hi,+I'm+Akhita+Das+👋" />
+# Hi, I am Akhita Das 👋
 
 ### Software Developer in the making
 
