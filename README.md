@@ -53,3 +53,11 @@ I believe in learning step by step and improving with every project.
 - John Johnson
 
 </div>
+
+---
+
+<div align="center">
+
+Always learning, always improving. 🚀
+
+</div>
