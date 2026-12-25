@@ -33,3 +33,20 @@ Alongside coding, I work on my communication and soft skills.
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![AI](https://img.shields.io/badge/AI-6A1B9A?style=for-the-badge)
+
+## 💭 Dev Quote
+<div align="center">
+
+*“First, solve the problem. Then, write the code.”*
+
+- John Johnson
+
+</div>
+
+---
+
+<div align="center">
+
+Always learning, always improving. 🚀
+
+</div>
