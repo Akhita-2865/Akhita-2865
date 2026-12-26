@@ -20,7 +20,7 @@ I believe in learning step by step and improving with every project.
 
 ## 🧑‍🎓 About Me
 - 🎓 Pursuing **BCA (Hons)** at IEM Kolkata, Class of 2028
-- 📜 NPTEL Elite certified (IIT Kanpur), Developing Soft Skills and Personality, 87%
+- 📜 NPTEL certified (IIT Kanpur, Elite + Silver) — Developing Soft Skills and Personality
 
 ---
 
