@@ -34,7 +34,7 @@ I believe in learning step by step and improving with every project.
 
 ## 🚀 Projects
 - [Attendance Tracker](https://akhita-2865.github.io/attendance-tracker/): web app to track class attendance (HTML, CSS, JavaScript)
-- - [College Help Chatbot](https://github.com/Akhita-2865/college-help-chatbot): a keyword-based chatbot in Python
+- [College Help Chatbot](https://github.com/Akhita-2865/college-help-chatbot): a keyword-based chatbot in Python
 
 ---
 
